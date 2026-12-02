@@ -82,6 +82,7 @@ Solutions to Striver’s DSA Beginner Sheet problems, organized by topic with st
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/arjunsingh2323/DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/arjunsingh2323/DSA/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
 | [2716-minimize-string-length](https://github.com/arjunsingh2323/DSA/tree/main/2716-minimize-string-length/) | Easy |
+| [3794-reverse-string-prefix](https://github.com/arjunsingh2323/DSA/tree/main/3794-reverse-string-prefix/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -201,6 +202,7 @@ Solutions to Striver’s DSA Beginner Sheet problems, organized by topic with st
 | [0349-intersection-of-two-arrays](https://github.com/arjunsingh2323/DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0881-boats-to-save-people](https://github.com/arjunsingh2323/DSA/tree/main/0881-boats-to-save-people/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/arjunsingh2323/DSA/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [3794-reverse-string-prefix](https://github.com/arjunsingh2323/DSA/tree/main/3794-reverse-string-prefix/) | Easy |
 ## Timsort
 | Problem Name | Difficulty |
 | ------- | ------- |
