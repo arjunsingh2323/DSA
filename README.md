@@ -86,6 +86,7 @@ Solutions to Striver’s DSA Beginner Sheet problems, organized by topic with st
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0234-palindrome-linked-list](https://github.com/arjunsingh2323/DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/arjunsingh2323/DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -198,6 +199,7 @@ Solutions to Striver’s DSA Beginner Sheet problems, organized by topic with st
 | [0019-remove-nth-node-from-end-of-list](https://github.com/arjunsingh2323/DSA/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/arjunsingh2323/DSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/arjunsingh2323/DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0234-palindrome-linked-list](https://github.com/arjunsingh2323/DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/arjunsingh2323/DSA/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/arjunsingh2323/DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0881-boats-to-save-people](https://github.com/arjunsingh2323/DSA/tree/main/0881-boats-to-save-people/) | Medium |
@@ -228,6 +230,7 @@ Solutions to Striver’s DSA Beginner Sheet problems, organized by topic with st
 | [0019-remove-nth-node-from-end-of-list](https://github.com/arjunsingh2323/DSA/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0203-remove-linked-list-elements](https://github.com/arjunsingh2323/DSA/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/arjunsingh2323/DSA/tree/main/0206-reverse-linked-list/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/arjunsingh2323/DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0237-delete-node-in-a-linked-list](https://github.com/arjunsingh2323/DSA/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
 | [0328-odd-even-linked-list](https://github.com/arjunsingh2323/DSA/tree/main/0328-odd-even-linked-list/) | Medium |
 ## Dynamic Programming
@@ -309,4 +312,5 @@ Solutions to Striver’s DSA Beginner Sheet problems, organized by topic with st
 | [0002-add-two-numbers](https://github.com/arjunsingh2323/DSA/tree/main/0002-add-two-numbers/) | Medium |
 | [0203-remove-linked-list-elements](https://github.com/arjunsingh2323/DSA/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/arjunsingh2323/DSA/tree/main/0206-reverse-linked-list/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/arjunsingh2323/DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 <!---LeetCode Topics End-->
