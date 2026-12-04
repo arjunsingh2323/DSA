@@ -83,6 +83,7 @@ Solutions to Striver’s DSA Beginner Sheet problems, organized by topic with st
 | [1812-determine-color-of-a-chessboard-square](https://github.com/arjunsingh2323/DSA/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
 | [2716-minimize-string-length](https://github.com/arjunsingh2323/DSA/tree/main/2716-minimize-string-length/) | Easy |
 | [3794-reverse-string-prefix](https://github.com/arjunsingh2323/DSA/tree/main/3794-reverse-string-prefix/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/arjunsingh2323/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -205,6 +206,7 @@ Solutions to Striver’s DSA Beginner Sheet problems, organized by topic with st
 | [0881-boats-to-save-people](https://github.com/arjunsingh2323/DSA/tree/main/0881-boats-to-save-people/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/arjunsingh2323/DSA/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [3794-reverse-string-prefix](https://github.com/arjunsingh2323/DSA/tree/main/3794-reverse-string-prefix/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/arjunsingh2323/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Timsort
 | Problem Name | Difficulty |
 | ------- | ------- |
