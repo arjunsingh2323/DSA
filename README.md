@@ -84,6 +84,7 @@ Solutions to Striver’s DSA Beginner Sheet problems, organized by topic with st
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/arjunsingh2323/DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/arjunsingh2323/DSA/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
 | [2716-minimize-string-length](https://github.com/arjunsingh2323/DSA/tree/main/2716-minimize-string-length/) | Easy |
+| [3110-score-of-a-string](https://github.com/arjunsingh2323/DSA/tree/main/3110-score-of-a-string/) | Easy |
 | [3794-reverse-string-prefix](https://github.com/arjunsingh2323/DSA/tree/main/3794-reverse-string-prefix/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/arjunsingh2323/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Stack
