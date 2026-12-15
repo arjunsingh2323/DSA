@@ -164,6 +164,7 @@ Solutions to Striver’s DSA Beginner Sheet problems, organized by topic with st
 | [1812-determine-color-of-a-chessboard-square](https://github.com/arjunsingh2323/DSA/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
 | [2180-count-integers-with-even-digit-sum](https://github.com/arjunsingh2323/DSA/tree/main/2180-count-integers-with-even-digit-sum/) | Easy |
 | [2427-number-of-common-factors](https://github.com/arjunsingh2323/DSA/tree/main/2427-number-of-common-factors/) | Easy |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/arjunsingh2323/DSA/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
 | [2544-alternating-digit-sum](https://github.com/arjunsingh2323/DSA/tree/main/2544-alternating-digit-sum/) | Easy |
 | [2652-sum-multiples](https://github.com/arjunsingh2323/DSA/tree/main/2652-sum-multiples/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/arjunsingh2323/DSA/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
@@ -320,4 +321,8 @@ Solutions to Striver’s DSA Beginner Sheet problems, organized by topic with st
 | [0203-remove-linked-list-elements](https://github.com/arjunsingh2323/DSA/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/arjunsingh2323/DSA/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/arjunsingh2323/DSA/tree/main/0234-palindrome-linked-list/) | Easy |
+## Geometry
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/arjunsingh2323/DSA/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
 <!---LeetCode Topics End-->
