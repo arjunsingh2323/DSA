@@ -9,15 +9,14 @@
 class Solution {
 public:
     bool hasCycle(ListNode *head) {
-        set<ListNode*>st;
-        ListNode* temp = head;
-        while(temp!=nullptr){
-            if(st.count(temp)) {
+        ListNode *fast = head, *slow = head;
+        while(fast!=nullptr && fast -> next != nullptr){
+            slow = slow->next;
+            fast = fast->next->next;
+
+            if(fast == slow){
                 return true;
             }
-            st.insert(temp);
-            temp = temp->next;
-
         }
         return false;
         
