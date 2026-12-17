@@ -27,6 +27,7 @@ Solutions to Striver’s DSA Beginner Sheet problems, organized by topic with st
 | [0410-split-array-largest-sum](https://github.com/arjunsingh2323/DSA/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0540-single-element-in-a-sorted-array](https://github.com/arjunsingh2323/DSA/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0561-array-partition](https://github.com/arjunsingh2323/DSA/tree/main/0561-array-partition/) | Easy |
+| [0575-distribute-candies](https://github.com/arjunsingh2323/DSA/tree/main/0575-distribute-candies/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/arjunsingh2323/DSA/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/arjunsingh2323/DSA/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0881-boats-to-save-people](https://github.com/arjunsingh2323/DSA/tree/main/0881-boats-to-save-people/) | Medium |
@@ -70,6 +71,7 @@ Solutions to Striver’s DSA Beginner Sheet problems, organized by topic with st
 | [0383-ransom-note](https://github.com/arjunsingh2323/DSA/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/arjunsingh2323/DSA/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0389-find-the-difference](https://github.com/arjunsingh2323/DSA/tree/main/0389-find-the-difference/) | Easy |
+| [0575-distribute-candies](https://github.com/arjunsingh2323/DSA/tree/main/0575-distribute-candies/) | Easy |
 | [2716-minimize-string-length](https://github.com/arjunsingh2323/DSA/tree/main/2716-minimize-string-length/) | Easy |
 | [3731-find-missing-elements](https://github.com/arjunsingh2323/DSA/tree/main/3731-find-missing-elements/) | Easy |
 | [3945-digit-frequency-score](https://github.com/arjunsingh2323/DSA/tree/main/3945-digit-frequency-score/) | Easy |
