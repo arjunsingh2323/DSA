@@ -10,25 +10,39 @@
  */
 class Solution {
 public:
-    bool isPalindrome(ListNode* head) {
-        ListNode * temp = head;
-        stack<int> st;
-        while(temp!=nullptr){
-            st.push(temp->val);
-            temp = temp->next;
+    ListNode * reverse(ListNode * head){
+        if(head==nullptr || head->next == nullptr){
+            return head;
         }
+        ListNode *newHead = reverse(head->next);
+        ListNode *front = head->next;
+        front -> next = head;
+        head->next = nullptr;
+        return newHead;
+    }
 
-        temp = head;
-        while(temp!=nullptr){
-            if(temp->val!=st.top()){
+    bool isPalindrome(ListNode* head) {
+        if(head == nullptr || head -> next == nullptr){
+            return true;
+        }
+        ListNode *slow = head;
+        ListNode *fast = head;
+        while(fast -> next!= nullptr  && fast ->next ->next != nullptr){
+            slow = slow->next;
+            fast = fast ->next ->next;
+        }
+        ListNode *newHead = reverse(slow->next);
+        ListNode *first = head, *second = newHead;
+        while(second!=nullptr){
+            if(first->val != second->val){
+                reverse(newHead);
                 return false;
             }
-            st.pop();
-            temp = temp->next;
+            first = first ->next;
+            second = second ->next;
         }
+        reverse(newHead);
         return true;
-        
-
 
         
     }
