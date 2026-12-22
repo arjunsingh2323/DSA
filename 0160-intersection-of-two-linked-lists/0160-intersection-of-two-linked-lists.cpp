@@ -8,22 +8,35 @@
  */
 class Solution {
 public:
-    ListNode *getIntersectionNode(ListNode *headA, ListNode *headB) {
-        map<ListNode*,int>mpp;
-        ListNode * temp = headA;
-        while(temp!=nullptr){
-            mpp[temp] = 1;
-            temp = temp->next;
-        }
-        temp = headB;
-        while(temp!=nullptr){
-            if(mpp.find(temp) != mpp.end()){
-                return temp;
-            }
-            temp = temp->next;
-        }
 
-        return nullptr;
+    ListNode * collisionPoint(ListNode * t1, ListNode* t2, int d){
+        while(d){
+            d--;
+            t2 = t2->next;
+        }
+        while(t1!=t2){
+            t1 = t1->next;
+            t2 = t2->next;
+        }
+        return t1;
+    }
+
+    ListNode *getIntersectionNode(ListNode *headA, ListNode *headB) {
+        ListNode* t1 = headA, *t2 = headB;
+        int n1 = 0, n2 = 0;
+        while(t1!=0){
+            n1++;
+            t1 = t1->next;
+        }
+        while(t2!=0){
+            n2++;
+            t2 = t2->next;
+        }
+        if(n1<n2){
+            return collisionPoint(headA,headB,n2-n1);
+        }
+        else return collisionPoint(headB,headA,n1-n2);
+
         
     }
 };
