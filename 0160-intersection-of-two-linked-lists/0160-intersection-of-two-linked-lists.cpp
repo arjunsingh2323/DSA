@@ -8,35 +8,18 @@
  */
 class Solution {
 public:
-
-    ListNode * collisionPoint(ListNode * t1, ListNode* t2, int d){
-        while(d){
-            d--;
-            t2 = t2->next;
-        }
+    ListNode *getIntersectionNode(ListNode *headA, ListNode *headB) {
+        ListNode * t1 = headA, *t2 = headB;
         while(t1!=t2){
             t1 = t1->next;
             t2 = t2->next;
+
+            if(t1 == t2) return t1;
+
+            if(t1 == nullptr)t1 = headB;
+            if(t2 == nullptr)t2 = headA;
         }
         return t1;
-    }
-
-    ListNode *getIntersectionNode(ListNode *headA, ListNode *headB) {
-        ListNode* t1 = headA, *t2 = headB;
-        int n1 = 0, n2 = 0;
-        while(t1!=0){
-            n1++;
-            t1 = t1->next;
-        }
-        while(t2!=0){
-            n2++;
-            t2 = t2->next;
-        }
-        if(n1<n2){
-            return collisionPoint(headA,headB,n2-n1);
-        }
-        else return collisionPoint(headB,headA,n1-n2);
-
         
     }
 };
