@@ -51,6 +51,7 @@ Solutions to Striver’s DSA Beginner Sheet problems, organized by topic with st
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/arjunsingh2323/DSA/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/arjunsingh2323/DSA/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3731-find-missing-elements](https://github.com/arjunsingh2323/DSA/tree/main/3731-find-missing-elements/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/arjunsingh2323/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3861-minimum-capacity-box](https://github.com/arjunsingh2323/DSA/tree/main/3861-minimum-capacity-box/) | Easy |
 | [3895-count-digit-appearances](https://github.com/arjunsingh2323/DSA/tree/main/3895-count-digit-appearances/) | Medium |
 | [3917-count-indices-with-opposite-parity](https://github.com/arjunsingh2323/DSA/tree/main/3917-count-indices-with-opposite-parity/) | Easy |
@@ -75,6 +76,7 @@ Solutions to Striver’s DSA Beginner Sheet problems, organized by topic with st
 | [0575-distribute-candies](https://github.com/arjunsingh2323/DSA/tree/main/0575-distribute-candies/) | Easy |
 | [2716-minimize-string-length](https://github.com/arjunsingh2323/DSA/tree/main/2716-minimize-string-length/) | Easy |
 | [3731-find-missing-elements](https://github.com/arjunsingh2323/DSA/tree/main/3731-find-missing-elements/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/arjunsingh2323/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3945-digit-frequency-score](https://github.com/arjunsingh2323/DSA/tree/main/3945-digit-frequency-score/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -128,6 +130,7 @@ Solutions to Striver’s DSA Beginner Sheet problems, organized by topic with st
 | [2706-buy-two-chocolates](https://github.com/arjunsingh2323/DSA/tree/main/2706-buy-two-chocolates/) | Easy |
 | [2733-neither-minimum-nor-maximum](https://github.com/arjunsingh2323/DSA/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 | [3731-find-missing-elements](https://github.com/arjunsingh2323/DSA/tree/main/3731-find-missing-elements/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/arjunsingh2323/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -231,6 +234,7 @@ Solutions to Striver’s DSA Beginner Sheet problems, organized by topic with st
 | [2553-separate-the-digits-in-an-array](https://github.com/arjunsingh2323/DSA/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [3360-stone-removal-game](https://github.com/arjunsingh2323/DSA/tree/main/3360-stone-removal-game/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/arjunsingh2323/DSA/tree/main/3701-compute-alternating-sum/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/arjunsingh2323/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/arjunsingh2323/DSA/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 | [3959-check-good-integer](https://github.com/arjunsingh2323/DSA/tree/main/3959-check-good-integer/) | Easy |
 | [4020-elevator-requests-i](https://github.com/arjunsingh2323/DSA/tree/main/4020-elevator-requests-i/) | Easy |
