@@ -43,6 +43,7 @@ Solutions to Striver’s DSA Beginner Sheet problems, organized by topic with st
 | [2078-two-furthest-houses-with-different-colors](https://github.com/arjunsingh2323/DSA/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/arjunsingh2323/DSA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/arjunsingh2323/DSA/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
+| [2678-number-of-senior-citizens](https://github.com/arjunsingh2323/DSA/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/arjunsingh2323/DSA/tree/main/2706-buy-two-chocolates/) | Easy |
 | [2733-neither-minimum-nor-maximum](https://github.com/arjunsingh2323/DSA/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/arjunsingh2323/DSA/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
@@ -89,6 +90,7 @@ Solutions to Striver’s DSA Beginner Sheet problems, organized by topic with st
 | [0389-find-the-difference](https://github.com/arjunsingh2323/DSA/tree/main/0389-find-the-difference/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/arjunsingh2323/DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/arjunsingh2323/DSA/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
+| [2678-number-of-senior-citizens](https://github.com/arjunsingh2323/DSA/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [2716-minimize-string-length](https://github.com/arjunsingh2323/DSA/tree/main/2716-minimize-string-length/) | Easy |
 | [3110-score-of-a-string](https://github.com/arjunsingh2323/DSA/tree/main/3110-score-of-a-string/) | Easy |
 | [3794-reverse-string-prefix](https://github.com/arjunsingh2323/DSA/tree/main/3794-reverse-string-prefix/) | Easy |
