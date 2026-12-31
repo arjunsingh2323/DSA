@@ -352,4 +352,8 @@ Solutions to Striver’s DSA Beginner Sheet problems, organized by topic with st
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/arjunsingh2323/DSA/tree/main/0141-linked-list-cycle/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/arjunsingh2323/DSA/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
